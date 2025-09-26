@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "15a13689-f86b-4d78-bb20-e91b06d9083f"
+      }
+    },
+    "android": {
+      "package": "com.narendra5566.eduapps"
+    }
+  }
+}
